@@ -9,3 +9,5 @@ Movimientos multiarticulares que imitan la vida cotidiana.
 ## Instrucciones
 1. Usa balones medicinales y tu propio peso corporal.
 
+## Consejos
+- Mantén la postura alineada.
