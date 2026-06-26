@@ -9,3 +9,5 @@ Trabajo aeróbico mediante el pedaleo constante.
 ## Instrucciones
 1. Ajusta la altura correcta del sillín.
 
+## Consejos
+- Usa equipamiento de seguridad reflectivo.
