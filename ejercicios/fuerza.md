@@ -3,3 +3,7 @@
 ## Descripción
 Los ejercicios de fuerza aumentan la masa muscular y la resistencia ósea.
 
+## Beneficios
+- Aumenta la densidad muscular.
+- Acelera el metabolismo.
+
