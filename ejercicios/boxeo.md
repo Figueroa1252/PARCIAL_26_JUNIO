@@ -9,3 +9,5 @@ Entrenamiento cardiovascular y de fuerza basado en golpeo.
 ## Instrucciones
 1. Ejecuta combinaciones de golpes directos y ganchos en saco.
 
+## Consejos
+- Utiliza vendajes protectores en las muñecas.
