@@ -9,3 +9,5 @@ Desplazamiento integral en medio acuático.
 ## Instrucciones
 1. Alterna series de crol, espalda y pecho.
 
+## Consejos
+- Cuida la coordinación al tomar aire.
