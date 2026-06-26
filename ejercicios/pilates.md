@@ -9,3 +9,5 @@ Entrenamiento enfocado en el control del transverso abdominal.
 ## Instrucciones
 1. Ejecuta movimientos lentos y controlados en el suelo.
 
+## Consejos
+- Controla cada fase de la respiración.
